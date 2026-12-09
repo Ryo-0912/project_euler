@@ -3,24 +3,24 @@ a = "
 6484899
 ".split("\n")
 
-p a
-puts a.class
+p a              #=> ["", "2747483", "6484899"]
+puts a.class     #=> Array
 
 b = "
 2747483
 6484899
 ".split("\n").join('')
 
-p b
-puts b.class
+p b              #=> "27474836484899" 
+puts b.class     #=> String
 
 c = "
 2747483
 6484899
 ".split("\n").join('').split('')
 
-p c
-puts c.class
+p c              #=> ["2", "7", "4", "7", "4", "8", "3", "6", "4", "8", "4", "8", "9", "9"]
+puts c.class     #=> Array
 
 d = "
 73167176531330624919225119674426574742355349194934
